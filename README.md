@@ -1,0 +1,2 @@
+# GRT8-TS1-2-OTA-BIN
+关于GRT8-TS1/2产品的OTA包仓库
